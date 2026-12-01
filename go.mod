@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/candlelight instead.
 module github.com/xmidt-org/candlelight
 
 go 1.26.5

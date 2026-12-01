@@ -1,9 +1,12 @@
 # candlelight
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/candlelight](https://github.com/rdkcentral/candlelight).
+> Please open issues and pull requests there.
+
 candlelight provides a simple chainable or uber-fx based wrapper for OpenTelemetry
 
-[![Build Status](https://github.com/xmidt-org/candlelight/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/candlelight/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/candlelight/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/candlelight?branch=main)
 [![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/candlelight)](https://goreportcard.com/report/github.com/xmidt-org/candlelight)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/candlelight/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/candlelight.svg)](https://github.com/xmidt-org/candlelight/releases)
